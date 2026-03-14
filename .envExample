@@ -1,0 +1,3 @@
+EMAIL_USER = 'abc@gmail.com' # your original email id
+EMAIL_PASS = abc@123 # Your generate password https://myaccount.google.com/apppasswords
+EMAIL_FROM = 'abc@gmail.com' #again same type
